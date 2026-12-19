@@ -174,7 +174,7 @@ For source-code & binary review with Joern (CPG + data-flow), see [`Source-Code-
 ### XSS
 
 - Reflected/stored — [Dalfox](https://github.com/hahwul/dalfox), [XSStrike](https://github.com/s0md3v/XSStrike), manual payload tuning
-- DOM — Burp DOM Invader, manual sink analysis
+- DOM — Burp DOM Invader, [es-chromium web scan](https://eyalsec.com/tools/es-chromium), manual sink analysis
 - Blind XSS — [XSS Hunter Express](https://github.com/mandatoryprogrammer/xsshunter-express), [Interactsh](https://github.com/projectdiscovery/interactsh)
 - CSP bypass — review `Content-Security-Policy`; look for `unsafe-inline`, `unsafe-eval`, overly broad CDNs, JSONP endpoints, [csp-evaluator](https://csp-evaluator.withgoogle.com/)
 - Filter bypass — case, encoding, event handlers, SVG, `<details>`, `<dialog open ontoggle>`, mutation XSS
